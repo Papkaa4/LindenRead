@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">LindenRead</string>
+    <string-array name="read_books_sort_options">
+        <item>Недавно изменены</item>
+        <item>Название</item>
+        <item>Автор</item>
+        <item>Недавно добавлены</item>
+    </string-array>
+</resources>

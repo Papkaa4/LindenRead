@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground">
+
+    <LinearLayout
+        android:id="@+id/read_books_filters"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:visibility="gone">
+
+        <androidx.appcompat.widget.SearchView
+            android:id="@+id/read_books_search"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:queryHint="Название, автор или серия"
+            app:iconifiedByDefault="false" />
+
+        <Spinner
+            android:id="@+id/read_books_sort"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:entries="@array/read_books_sort_options" />
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv_library"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_below="@id/read_books_filters"
+        android:layout_alignParentBottom="true"
+        android:clipToPadding="false"
+        android:padding="8dp"
+        android:paddingBottom="16dp" />
+
+    <!-- Empty Library View -->
+    <LinearLayout
+        android:id="@+id/layout_empty_library"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:visibility="gone">
+
+        <ImageView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:src="@android:drawable/ic_menu_agenda"
+            app:tint="@color/linden_teal_primary" />
+
+        <TextView
+            android:id="@+id/tv_empty_library_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="Ваша библиотека пуста"
+            android:textColor="@color/linden_light_on_bg"
+            android:textSize="20sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:gravity="center"
+            android:text="Нажмите кнопку ниже, чтобы выдать разрешения и добавить свою первую книгу"
+            android:textColor="@color/linden_light_on_surface_variant"
+            android:textSize="14sp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_empty_add_book"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Добавить книгу"
+            app:backgroundTint="@color/linden_teal_primary"
+            app:cornerRadius="@dimen/corner_medium" />
+
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/fab_import"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="16dp"
+        android:contentDescription="Импортировать книгу"
+        android:src="@android:drawable/ic_input_add"
+        app:backgroundTint="@color/linden_teal_primary"
+        app:tint="@color/linden_teal_on_primary" />
+
+</RelativeLayout>

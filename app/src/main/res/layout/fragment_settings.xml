@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Внешний вид приложения" android:textColor="@color/linden_orange_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="14dp" android:text="Тема интерфейса" android:textStyle="bold" />
+        <RadioGroup android:id="@+id/settings_app_theme" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/settings_theme_system" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Системная" />
+            <RadioButton android:id="@+id/settings_theme_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Светлая" />
+            <RadioButton android:id="@+id/settings_theme_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Тёмная" />
+        </RadioGroup>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Библиотека" android:textColor="@color/linden_orange_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Режим списка книг" android:textStyle="bold" />
+        <RadioGroup android:id="@+id/settings_library_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/settings_view_grid" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Сетка" />
+            <RadioButton android:id="@+id/settings_view_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Список" />
+        </RadioGroup>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Сортировка по умолчанию" android:textStyle="bold" />
+        <Spinner android:id="@+id/settings_sort" android:layout_width="match_parent" android:layout_height="48dp" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/settings_card_progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Показывать прогресс на карточке" android:textColor="@color/linden_text_dark" app:useMaterialThemeColors="true" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Поведение" android:textColor="@color/linden_orange_primary" android:textSize="20sp" android:textStyle="bold" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/settings_auto_save" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Автоматически сохранять прогресс" app:useMaterialThemeColors="true" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/settings_restore" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Продолжать с последнего места" app:useMaterialThemeColors="true" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18dp" android:text="Настройки чтения по умолчанию" android:textColor="@color/linden_orange_primary" android:textSize="20sp" android:textStyle="bold" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Новые книги получат эти параметры. Настройки уже читавшихся файлов сохраняются отдельно." android:textColor="@color/linden_light_on_surface_variant" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="Режим чтения" android:textStyle="bold" />
+        <TextView android:id="@+id/settings_mode_description" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/linden_light_on_surface_variant" />
+        <RadioGroup android:id="@+id/settings_reader_mode" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/settings_mode_scroll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Прокрутка" />
+            <RadioButton android:id="@+id/settings_mode_paged" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Перелистывание" />
+        </RadioGroup>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Тема страницы" android:textStyle="bold" />
+        <RadioGroup android:id="@+id/settings_page_theme" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <RadioButton android:id="@+id/settings_page_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Светлая" />
+            <RadioButton android:id="@+id/settings_page_sepia" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Сепия" />
+            <RadioButton android:id="@+id/settings_page_dark" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Тёмная" />
+            <RadioButton android:id="@+id/settings_page_night" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ночная" />
+        </RadioGroup>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Размер шрифта" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/settings_font_minus" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="56dp" android:layout_height="48dp" android:text="A−" />
+            <TextView android:id="@+id/settings_font_value" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="18 sp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/settings_font_plus" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="56dp" android:layout_height="48dp" android:text="A+" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Межстрочный интервал" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/settings_line_minus" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="56dp" android:layout_height="48dp" android:text="−" />
+            <TextView android:id="@+id/settings_line_value" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="1.4" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/settings_line_plus" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="56dp" android:layout_height="48dp" android:text="+" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Ширина полей" android:textStyle="bold" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton android:id="@+id/settings_margin_minus" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="56dp" android:layout_height="48dp" android:text="−" />
+            <TextView android:id="@+id/settings_margin_value" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="16 dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/settings_margin_plus" style="@style/Widget.Material3.Button.OutlinedButton" android:layout_width="56dp" android:layout_height="48dp" android:text="+" />
+        </LinearLayout>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Выравнивание текста" android:textStyle="bold" />
+        <RadioGroup android:id="@+id/settings_alignment" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <RadioButton android:id="@+id/settings_alignment_justify" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="По ширине" />
+            <RadioButton android:id="@+id/settings_alignment_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="По левому краю" />
+        </RadioGroup>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Способ перелистывания" android:textStyle="bold" />
+        <Spinner android:id="@+id/settings_turn_method" android:layout_width="match_parent" android:layout_height="48dp" />
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="Панели читалки" android:textStyle="bold" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/settings_top_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Показывать верхнюю панель" app:useMaterialThemeColors="true" />
+        <com.google.android.material.switchmaterial.SwitchMaterial android:id="@+id/settings_bottom_panel" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Показывать нижнюю панель" app:useMaterialThemeColors="true" />
+        <View android:layout_width="match_parent" android:layout_height="24dp" />
+    </LinearLayout>
+</ScrollView>

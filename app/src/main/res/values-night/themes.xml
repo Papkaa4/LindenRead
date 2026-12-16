@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.LindenRead" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/linden_orange_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/linden_purple_container</item>
+        <item name="colorOnPrimaryContainer">@color/linden_text_dark</item>
+        <item name="colorSecondary">@color/linden_purple_secondary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/linden_light_surface_variant</item>
+        <item name="colorOnSecondaryContainer">@color/linden_text_dark</item>
+        <item name="colorTertiary">@color/linden_orange_primary</item>
+        <item name="android:colorBackground">@color/linden_light_bg</item>
+        <item name="colorSurface">@color/linden_light_surface</item>
+        <item name="colorOnSurface">@color/linden_text_dark</item>
+        <item name="colorSurfaceVariant">@color/linden_light_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/linden_text_muted</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@color/linden_purple_primary</item>
+        <item name="android:navigationBarColor">@color/linden_light_bg</item>
+    </style>
+</resources>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- LindenRead Orange-Purple Brand Palette -->
+    <color name="linden_purple_dark_bg">#241B35</color>
+    <color name="linden_purple_primary">#38264B</color>
+    <color name="linden_purple_secondary">#62417D</color>
+    <color name="linden_purple_container">#4C3466</color>
+
+    <color name="linden_orange_primary">#F28B38</color>
+    <color name="linden_orange_light">#FFAD65</color>
+    <color name="linden_peach_accent">#FFE2CA</color>
+
+    <color name="linden_light_bg">#F8F5FA</color>
+    <color name="linden_light_surface">#FFFFFF</color>
+    <color name="linden_light_surface_variant">#ECE6F2</color>
+
+    <color name="linden_text_dark">#2B2035</color>
+    <color name="linden_text_muted">#806D8D</color>
+
+    <color name="white">#FFFFFF</color>
+
+    <!-- Legacy compatibility tokens -->
+    <color name="linden_teal_primary">#F28B38</color>
+    <color name="linden_teal_primary_container">#FFE2CA</color>
+    <color name="linden_teal_on_primary">#FFFFFF</color>
+    <color name="linden_teal_on_primary_container">#2B2035</color>
+
+    <color name="linden_wood_secondary">#62417D</color>
+    <color name="linden_wood_secondary_container">#ECE6F2</color>
+    <color name="linden_wood_on_secondary">#FFFFFF</color>
+    <color name="linden_wood_on_secondary_container">#2B2035</color>
+
+    <color name="linden_gold_tertiary">#F28B38</color>
+
+    <color name="linden_light_on_bg">#2B2035</color>
+    <color name="linden_light_on_surface">#2B2035</color>
+    <color name="linden_light_on_surface_variant">#806D8D</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="linden_dark_bg">#241B35</color>
+    <color name="linden_dark_surface">#38264B</color>
+    <color name="linden_dark_surface_variant">#4C3466</color>
+    <color name="linden_dark_on_bg">#F8F5FA</color>
+    <color name="linden_dark_on_surface">#F8F5FA</color>
+    <color name="linden_dark_on_surface_variant">#FFE2CA</color>
+    <color name="linden_dark_primary">#F28B38</color>
+    <color name="linden_dark_primary_container">#62417D</color>
+    <color name="linden_dark_on_primary_container">#FFE2CA</color>
+
+    <!-- Reader Themes -->
+    <color name="reader_sepia_bg">#F4ECD8</color>
+    <color name="reader_sepia_text">#4A3E3D</color>
+    <color name="reader_dark_bg">#241B35</color>
+    <color name="reader_dark_text">#F8F5FA</color>
+    <color name="reader_night_bg">#000000</color>
+    <color name="reader_night_text">#FFE2CA</color>
+    <color name="reader_controls_bg">#21182F</color>
+    <color name="reader_controls_text">#F8F5FA</color>
+    <color name="reader_controls_divider">#62417D</color>
+
+    <!-- Badges -->
+    <color name="format_epub_bg">#F28B38</color>
+    <color name="format_pdf_bg">#62417D</color>
+    <color name="format_fb2_bg">#38264B</color>
+    <color name="format_txt_bg">#806D8D</color>
+    <color name="format_docx_bg">#38264B</color>
+    <color name="format_mobi_bg">#F28B38</color>
+</resources>

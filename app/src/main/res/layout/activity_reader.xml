@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/reader_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:background="@color/linden_light_bg">
+
+    <FrameLayout
+        android:id="@+id/reader_container"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/linden_light_bg" />
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/reader_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:layout_gravity="top"
+        android:background="@color/reader_controls_bg"
+        android:elevation="4dp"
+        app:navigationIcon="@android:drawable/ic_menu_revert"
+        app:title="Читалка"
+        app:titleTextColor="@color/reader_controls_text" />
+
+    <LinearLayout
+        android:id="@+id/reader_bottom_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:background="@color/reader_controls_bg"
+        android:elevation="6dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingStart="12dp"
+        android:paddingTop="5dp"
+        android:paddingEnd="12dp"
+        android:paddingBottom="8dp">
+
+        <TextView
+            android:id="@+id/tv_reader_progress_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Страница 1 из 1 · 0%"
+            android:textColor="@color/reader_controls_text"
+            android:textSize="13sp" />
+
+        <SeekBar
+            android:id="@+id/seekbar_reader_progress"
+            android:layout_width="match_parent"
+            android:layout_height="32dp"
+            android:max="1000"
+            android:progressTint="@color/linden_orange_primary"
+            android:thumbTint="@color/linden_orange_light" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_reader_mode"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:minWidth="0dp"
+                android:text="Прокрутка"
+                android:textColor="@color/reader_controls_text"
+                app:iconTint="@color/reader_controls_text" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_reader_toc"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:minWidth="0dp"
+                android:text="Оглавление"
+                android:textColor="@color/reader_controls_text" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btn_reader_settings"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_weight="1"
+                android:minWidth="0dp"
+                android:text="Текст"
+                android:textColor="@color/reader_controls_text" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

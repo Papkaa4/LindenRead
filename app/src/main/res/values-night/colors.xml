@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="linden_purple_dark_bg">#17111F</color>
+    <color name="linden_purple_primary">#30203F</color>
+    <color name="linden_purple_secondary">#9B78B5</color>
+    <color name="linden_purple_container">#453255</color>
+    <color name="linden_peach_accent">#62417D</color>
+    <color name="linden_light_bg">#17111F</color>
+    <color name="linden_light_surface">#241B30</color>
+    <color name="linden_light_surface_variant">#382B46</color>
+    <color name="linden_text_dark">#F5EFFA</color>
+    <color name="linden_text_muted">#C4B4D2</color>
+    <color name="linden_light_on_bg">#F5EFFA</color>
+    <color name="linden_light_on_surface">#F5EFFA</color>
+    <color name="linden_light_on_surface_variant">#C4B4D2</color>
+    <color name="linden_teal_on_primary_container">#F5EFFA</color>
+    <color name="linden_wood_on_secondary_container">#F5EFFA</color>
+    <color name="linden_wood_secondary_container">#382B46</color>
+</resources>

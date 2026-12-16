@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_tiny">4dp</dimen>
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_normal">16dp</dimen>
+    <dimen name="spacing_medium">24dp</dimen>
+    <dimen name="spacing_large">32dp</dimen>
+
+    <!-- Corner Radius -->
+    <dimen name="corner_small">8dp</dimen>
+    <dimen name="corner_medium">12dp</dimen>
+    <dimen name="corner_large">16dp</dimen>
+    <dimen name="corner_full">100dp</dimen>
+
+    <!-- Elevation -->
+    <dimen name="elevation_flat">0dp</dimen>
+    <dimen name="elevation_card">2dp</dimen>
+    <dimen name="elevation_bottom_nav">4dp</dimen>
+    <dimen name="elevation_dialog">8dp</dimen>
+
+    <!-- Cover Dimensions -->
+    <dimen name="cover_grid_height">180dp</dimen>
+    <dimen name="cover_list_width">56dp</dimen>
+    <dimen name="cover_list_height">84dp</dimen>
+    <dimen name="cover_detail_height">240dp</dimen>
+</resources>
